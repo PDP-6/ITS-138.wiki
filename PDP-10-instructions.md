@@ -2,6 +2,8 @@
 
 PDP-10 instructions generally have the form `OPCODE ACCUMULATOR,ADDRESS`.  A field that is left out becomes 0.  The opcode is a 9-bit field; see below for symbols.  The accumulator is a 4-bit field.  The address has the form `@OFFSET(INDEX)`; again all parts are optional.  The offset is an 18-bit address.  The index is a 4-bit field which specifies an accumulator to add to the offset.  `@`, if present, specifies indirect addressing.
 
+The I/O instructions have a slight variation on this that looks like `OPCODE DEVICE,ADDRESS`.  The device is a 7-bit field.
+
 Opcodes from MIDAS source code.
 
 * UFA
