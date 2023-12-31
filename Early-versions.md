@@ -12,8 +12,10 @@
 | AIM 169 | 1968-12-08 | 444 | 159 | | | 124 | 39
 | .INFO.;MIDAS RCENT? | 1969-06-21 | | | | 41
 | AIM 161A | 1969-07-14 | 530 | 198 | | | 142 | 39
+| [Article](https://raw.githubusercontent.com/larsbrinkhoff/its-archives/master/articles/Personality.pdf) | 1969-11-01 | 549 | | | | 147 | |  107
 | .INFO.;TECO RECENT | 1969-10-26 | | | 158
 | AIM 194 | 1970-04 | | | 175
 | ToTS 3100150 | <1971-04-01 | 671 | 279 | 187 | 74 | 205 | 56 | 131
-| AIM 215A | | | | | | | | | 120
-| AIM 147A | 698 | 317 | 206 | 75
+| AIM 215A | 1971-09 | | | | | | | | 120
+| AIM 147A | 1971-09 | 698 | 317 | 206 | 75
+| H;MIDAS H76A | 1971-09-12 | 698 | | | 76
