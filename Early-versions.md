@@ -13,8 +13,10 @@
 | AIM 161 | 1968-06 | 350
 | AIM 169 | 1968-12-08 | 444 | 159 | | | 124 | 39
 | AIM 170 | 1969-01 | 454
+| .INFO.;LISP INFO | 1969-04-25 | | | | | | 104
 | .INFO.;MIDAS RCENT? | 1969-06-21 | | | | 41
 | AIM 161A | 1969-07-14 | 530 | 198 | | | 142 | 39
+| .INFO.;DDT INFO | 1969-09-12 | | 201
 | .INFO.;TECO RECENT | 1969-10-26 | | | 158
 | [Article](https://raw.githubusercontent.com/larsbrinkhoff/its-archives/master/articles/Personality.pdf) | 1969-11-01 | 549 | | | | 147 | |  107
 | AIM 194 | 1970-04 | | | 175
