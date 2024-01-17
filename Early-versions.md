@@ -22,6 +22,7 @@
 | .INFO.;DDT INFO | 1969-09-12 | | 201
 | .INFO.;TECO RECENT | 1969-10-26 | | | 158
 | [Article](https://raw.githubusercontent.com/larsbrinkhoff/its-archives/master/articles/Personality.pdf) | 1969-11-01 | 549 | | | | 147 | |  107
+| AIM 190 | 1970-03 | | | | | | | 105
 | AIM 194 | 1970-04 | | | 175
 | ToTS 3100150 | <1971-04-01 | 671 | 279 | 187 | 74 | 205 | 56 | 131
 | AIM 215A | 1971-09 | | | | | | | | 120
