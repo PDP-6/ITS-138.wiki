@@ -11,3 +11,20 @@
 | TECO 132 | DSK | SYSENG | SYSENG | 01:26:31 JAN 22,1969 | TECO source code
 | LISP 97 | DSK | LISP | LISP | 08:50:47 FEB 02,1969 | Maclisp interpreter and runtime
 | - | - | - | - | - | PROG DO READ FOR LISP 97
+
+---
+
+- [ ] Mac lisp
+- [ ] Lisp cs2 - lisp compiler written in Fortran style ("Before we knew how to code")
+- [ ] Teco Editor 1969 - large listing - 150 pgs?
+- [ ] DDT Debugger 1968 (Maybe part of ITS?)
+- [ ] Lisp teco-sm 1968 (Maybe Lisp Macros?)
+- [ ] OLT2
+- [ ] Lisp Teco documentation
+- [ ] Lisp 97 compiler written in pdp6 asm
+- [ ] Users guide to lisp 1970 (Gerry had two copies, kept one and handed me the other).
+- [ ] Mac lisp init compiler 1976. "Written in a more modern style" - code generator for some not-pdp6 machine. Probably for GE-635 Multics
+- [ ] LAP assembler for pdp6 written in Lisp
+- [ ] Polynomial arithmetic in pads lisp ‘no idea’
+- [ ] LISP-97 1969 written in assembler
+- [ ] PDP-6 Lisp 1967
